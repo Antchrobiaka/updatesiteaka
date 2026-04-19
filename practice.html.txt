@@ -1,0 +1,44 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Practice</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="quiz.html">Quiz</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h3>📘 Math Practice</h3>
+    <p>10 + 7 = ?</p>
+    <button class="btn" onclick="alert('Answer: 17')">Show Answer</button>
+  </div>
+
+  <div class="card">
+    <h3>🔬 Science Practice</h3>
+    <p>What planet do we live on?</p>
+    <button class="btn" onclick="alert('Answer: Earth')">Show Answer</button>
+  </div>
+
+  <div class="card">
+    <h3>📖 English Practice</h3>
+    <p>Fix this sentence: "he go to school"</p>
+    <button class="btn" onclick="alert('Correct: He goes to school')">Show Answer</button>
+  </div>
+
+</div>
+
+</body>
+</html>

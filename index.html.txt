@@ -1,0 +1,37 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Aka Assignment Helper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Aka Assignment Helper</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="practice.html">Practice</a>
+    <a href="videos.html">Videos</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h2>Study Smarter, Not Harder</h2>
+  <p>Free tools, practice, and videos to help you succeed in school.</p>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+    <p>Boost your grades with real assignments and practice.</p>
+  </div>
+
+  <a class="btn" href="subjects.html">Start Learning</a>
+</div>
+
+</body>
+</html>

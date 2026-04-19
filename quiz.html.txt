@@ -1,0 +1,61 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Quiz System</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="subjects.html">Subjects</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <p>1. What is 5 + 3?</p>
+    <button class="btn" onclick="check(1,8)">8</button>
+    <button class="btn" onclick="check(1,6)">6</button>
+  </div>
+
+  <div class="card">
+    <p>2. What is H2O?</p>
+    <button class="btn" onclick="check(2,'water')">Water</button>
+    <button class="btn" onclick="check(2,'fire')">Fire</button>
+  </div>
+
+  <div class="card">
+    <p>3. Choose correct sentence:</p>
+    <button class="btn" onclick="check(3,'correct')">She is happy</button>
+    <button class="btn" onclick="check(3,'wrong')">She are happy</button>
+  </div>
+
+  <p id="result"></p>
+
+</div>
+
+<script>
+function check(q, answer) {
+  let correct = {
+    1: 8,
+    2: "water",
+    3: "correct"
+  };
+
+  if (answer === correct[q]) {
+    document.getElementById("result").innerText = "Correct!";
+  } else {
+    document.getElementById("result").innerText = "Try again!";
+  }
+}
+</script>
+
+</body>
+</html>

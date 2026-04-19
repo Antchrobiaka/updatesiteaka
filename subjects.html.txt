@@ -1,0 +1,47 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Subjects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Subjects</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="practice.html">Practice</a>
+    <a href="quiz.html">Quiz</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904">
+    <h3>📘 Math</h3>
+    <p>Algebra, geometry, equations, and problem solving.</p>
+    <p>Example: Solve 2x + 5 = 15</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d">
+    <h3>🔬 Science</h3>
+    <p>Biology, chemistry, physics basics.</p>
+    <p>Example: What is photosynthesis?</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba">
+    <h3>📖 English</h3>
+    <p>Grammar, essays, reading skills.</p>
+    <p>Example: Write a short paragraph about your goals.</p>
+  </div>
+
+</div>
+
+</body>
+</html>
